@@ -5,6 +5,9 @@ permalink: /researchprojects
 comments: false
 ---
 
+* TOC
+{:toc}
+
 ### Hyperpolarized Carbon-13 MRI: Methods
 
 Hyperpolarized Carbon-13 MRI is a relatively novel imaging method of collecting in vivo metabolic information in a minimally invasive imaging procedure. Applications for this technique span various anatomical organs, including: cardiac, kidneys, brain, liver, pancreas, and clinical significances, such as: disease and cancer staging, response to therapy and surgical planning. UCSF pioneered this work with the first in vivo human study in 2013 and continues to be a strong leader in the field. Our group currently focuses on kidney and cardiac applications as well as development of acquisition methods and analysis tools to improve speed/SNR of imaging procedures and quantification of results.  
@@ -79,7 +82,7 @@ The most promising method for direct measurement of myelin is ultra-short echo t
 
 We are working to develop and apply novel UTE MRI sequences and/or post-processing methods for direct myelin imaging. For example, utilizing novel non-Cartesian k-space patterns, multiple TE acquisitions, combining other MRI techniques like balanced steady state free precession (bSSFP) to UTE MRI, and establishing comprehensive fitting models to separate signals originating from myelin. In addition, we are partnering with collaborators at UCSF Neurology to apply these UTE MRI based imaging modalities to better characterize lesions in MS patients.
 
-![Myelin Imaging](../assets/images/research_projects/myelin_ute.jpeg)
+![Myelin Imaging](../assets/images/research_projects/ute_bssfp-myelin_imaging.jpeg)
 
 1. Boucneau, Tanguy, Peng Cao, Shuyu Tang, Misung Han, Duan Xu, Roland G. Henry, and Peder E. Z. Larson. “In Vivo Characterization of Brain Ultrashort-T2 Components.” Magnetic Resonance in Medicine 80, no. 2 (August 1, 2018): 726–35. <https://doi.org/10.1002/mrm.27037>
 2. Deveshwar, Nikhil, Jingwen Yao, Misung Han, Nicholas Dwork, Xin Shen, Emil Ljungberg, Eduardo Caverzasi, et al. “Quantification of the in Vivo Brain Ultrashort-T2 * Component in Healthy Volunteers.” Magnetic Resonance in Medicine, January 30, 2024. <https://doi.org/10.1002/mrm.30013>
