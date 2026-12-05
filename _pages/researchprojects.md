@@ -83,7 +83,7 @@ We are working to develop and apply novel UTE MRI sequences and/or post-processi
 
 1. Boucneau, Tanguy, Peng Cao, Shuyu Tang, Misung Han, Duan Xu, Roland G. Henry, and Peder E. Z. Larson. “In Vivo Characterization of Brain Ultrashort-T2 Components.” Magnetic Resonance in Medicine 80, no. 2 (August 1, 2018): 726–35. <https://doi.org/10.1002/mrm.27037>
 2. Deveshwar, Nikhil, Jingwen Yao, Misung Han, Nicholas Dwork, Xin Shen, Emil Ljungberg, Eduardo Caverzasi, et al. “Quantification of the in Vivo Brain Ultrashort-T2 * Component in Healthy Volunteers.” Magnetic Resonance in Medicine, January 30, 2024. <https://doi.org/10.1002/mrm.30013>
-3. <https://pubmed.ncbi.nlm.nih.gov/38525680/>
+3. Shen, X., Caverzasi, E., Yang, Y., Liu, X., Green, A., Henry, R. G., Emir, U., and Larson, P. E. Z. “3D Balanced SSFP UTE MRI for Multiple Contrasts Whole Brain Imaging.” Magnetic Resonance in Medicine 92, no. 2 (August 2024): 702–14. <https://doi.org/10.1002/mrm.30093> <https://pubmed.ncbi.nlm.nih.gov/38525680/>
 
 ### PET/MR and PET Methods
 
